@@ -1,129 +1,42 @@
-# <img src="https://media.giphy.com/media/hvRJCLFzcasr6/giphy.gif" width="30"> Hey, I'm Himanshu Kashyap 👨‍💻
+<h1>Hi, I'm Himanshu Kashyap</h1>
 
-<p align="left">
-<img src="https://komarev.com/ghpvc/?username=himanshu7906&label=Profile%20Views&color=0e75b6&style=flat" />
-<img src="https://img.shields.io/github/followers/himanshu7906?label=Followers&style=flat&color=0e75b6" />
+**Full-stack & GenAI engineer at Sofyrus Technologies.**
+I build developer tools for AI coding agents, self-hosted infrastructure in Rust, and production web apps in TypeScript.
+
+<p>
+  <a href="https://www.linkedin.com/in/himanshukashyap7906"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://himanshu7906.github.io/Himanshu_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:himanshu2001kashyap@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
----
+## What I'm building
 
-## 🚀 Full Stack Developer • Generative AI Engineer • System Builder
+| Project | What it is | Stack |
+|---|---|---|
+| **[Hostwarden](https://github.com/himanshu7906/hostwarden)** | Agentless Linux server monitoring over SSH. CPU, memory, disk, Docker, failed services, SSH logins and alerts, with nothing installed on the servers. Ships as a single binary. | Rust · Axum · SQLx · React |
+| **[Agent Squad](https://github.com/himanshu7906/Agent-Squad)** | Ten specialist AI dev agents installed as slash commands for Claude Code, Codex and Antigravity. Use one at a time, or run them as a team that remembers your project between sessions. | PowerShell · Prompt engineering |
+| **[Scrollshot](https://github.com/himanshu7906/Scrollshot)** | Cross-browser Manifest V3 extension that captures a full page, the viewport, a region or a single element and copies it straight to the clipboard. | JavaScript · WebExtensions |
 
-I build **scalable, production-ready applications** that combine
-⚡ Full Stack Engineering + 🤖 Generative AI + 🏗 System Design
+## Selected work
 
-* 🔧 Architecting **microservices & distributed systems**
-* 🤖 Developing **AI-powered apps using LLMs & vector databases**
-* 🌐 Creating **modern, high-performance frontend experiences**
-* ⚡ Writing **clean, maintainable, production-grade code**
+- **[MediSync](https://github.com/himanshu7906/MediSync)**: doctor appointment platform with patient, doctor and admin roles, online payments and GSAP-animated UI. *MERN*
+- **[Mock Interview App](https://github.com/himanshu7906/Mock_Interview_App)**: AI interviewer that runs live sessions over WebSockets and scores your answers. *TypeScript · LLMs*
+- **[NestJS Auth Microservices](https://github.com/himanshu7906/Nest-Auth-Microservices)**: API gateway plus auth and user services over TCP, with JWT and RBAC. *NestJS · Prisma · PostgreSQL*
+- **[Twitter ETL Pipeline](https://github.com/himanshu7906/Twitter-ETL-Pipeline-Airflow)**: extracts tweets, transforms them with Pandas and loads them into PostgreSQL, orchestrated by Airflow. *Python · Airflow*
+- **[Path-Finding Visualizer](https://github.com/himanshu7906/Path-Finding-Visualizer)**: interactive visualization of shortest-path algorithms. *Python*
 
----
+## Tech
 
-## 🧠 What I’m Currently Focused On
-
-* 🏗 Scalable backend systems (NestJS, microservices)
-* 🤖 Generative AI apps (LangChain, OpenAI, RAG)
-* ☁️ DevOps & Cloud (Docker, AWS)
-* 📊 System Design & real-world architecture
-
----
-
-## 💻 Tech Stack
-
-### 👨‍💻 Core
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat\&logo=javascript)
-![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat\&logo=typescript)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat\&logo=react)
-![Next.js](https://img.shields.io/badge/-Next.js-black?style=flat\&logo=next.js)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat\&logo=node.js)
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat\&logo=nestjs)
-
----
-
-### 🤖 AI / GenAI
-
-![OpenAI](https://img.shields.io/badge/-OpenAI-black?style=flat)
-![LangChain](https://img.shields.io/badge/-LangChain-green?style=flat)
-![HuggingFace](https://img.shields.io/badge/-HuggingFace-yellow?style=flat)
-![VectorDB](https://img.shields.io/badge/-VectorDB-orange?style=flat)
-
----
-
-### ⚙️ Dev & Infra
-
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat\&logo=mongodb)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat\&logo=postgresql)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat\&logo=docker)
-![Linux](https://img.shields.io/badge/-Linux-black?style=flat\&logo=linux)
-
----
-
-## 🏆 Featured Projects
-
-### 🏥 MediSync — Healthcare SaaS Platform
-
-🔗 https://github.com/himanshu7906/MediSync
-
-* Premium **doctor appointment ecosystem (MERN)**
-* Advanced **UI/UX with GSAP animations**
-* Role-based system: Patient • Doctor • Admin
-* Integrated **payments (Stripe/Razorpay) + Cloudinary**
-* Designed as a **scalable SaaS product**
-
----
-
-### 🧠 Mock Interview App (AI)
-
-🔗 https://github.com/himanshu7906/Mock_Interview_App
-
-* AI-powered mock interview system
-* Real-time evaluation & feedback
-* Built using **LLM-based interaction systems**
-
----
-
-### 🔐 NestJS Auth Microservices
-
-🔗 https://github.com/himanshu7906/Nest-Auth-Microservices
-
-* Microservices-based authentication system
-* API Gateway + Redis messaging
-* Production-ready backend architecture
-
----
-
-## 🤖 AI & Data Projects
-
-* 🧠 MediBot — AI medical assistant (LLM + Vector DB)
-* 📄 AI Content Summarizer & ATS Tool
-* 📊 Apache Airflow ETL Pipeline (Real-time data processing)
-* ❤️ ML-based Health Prediction Models
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=himanshu7906&show_icons=true&theme=tokyonight&count_private=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=himanshu7906&theme=tokyonight" width="48%" />
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,rust,python,react,nextjs,nodejs,nestjs,express,tailwind" alt="Languages and frameworks" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma,docker,aws,linux,git,githubactions" alt="Data and infrastructure" />
 </p>
 
----
+**AI:** LLM APIs (Claude, OpenAI), LangChain, RAG and vector databases, MCP servers, agent tooling.
 
-## 🧠 Engineering Philosophy
+## Currently
 
-> I build systems that are not just functional —
-> but **scalable, maintainable, and ready for real-world use**
-
----
-
-## 📫 Connect With Me
-
-* 💼 https://www.linkedin.com/in/himanshukashyap7906
-* 📧 [himanshu2001kashyap@gmail.com](mailto:himanshu2001kashyap@gmail.com)
-* 🌐 https://himanshu7906.github.io/Himanshu_Portfolio
-
----
-
-⭐ *Focused on building impactful systems with clean architecture and AI integration*
+- Building tools that let AI agents work in real environments: browsers, servers and codebases
+- Going deeper on Rust for small, fast, self-hosted infrastructure
+- Open to interesting full-stack and AI engineering conversations. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/himanshukashyap7906).
