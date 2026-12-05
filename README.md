@@ -1,85 +1,80 @@
 <div align="center">
-  <h1>Hi, I'm Himanshu Kashyap 👋</h1>
-  <h3>Full-Stack & Generative AI Engineer · Rust & Go Systems Builder</h3>
-  <p>
-    Building AI agent tooling, self-hosted security &amp; server infrastructure, and production fintech applications at <b>Sofyrus Technologies</b> · <b>Aligarh, Uttar Pradesh, India</b>
-  </p>
 
-  <p>
-    <a href="https://linkedin.com">
-      <img src="https://shields.io" alt="Himanshu Kashyap LinkedIn" />
-    </a>
-    <a href="https://github.io">
-      <img src="https://shields.io" alt="Himanshu Kashyap Portfolio" />
-    </a>
-    <a href="https://about.me">
-      <img src="https://shields.io" alt="Himanshu Kashyap About.me" />
-    </a>
-    <a href="mailto:himanshu2001kashyap@gmail.com">
-      <img src="https://shields.io" alt="Email Himanshu Kashyap" />
-    </a>
-  </p>
+# Hi, I'm Himanshu Kashyap 👋
+
+### Full-Stack & Generative AI Engineer · AI Agent Tooling · Rust & Go Systems
+
+I build developer tools that let AI coding agents work safely in real environments (browsers, servers and codebases), plus lightweight self-hosted infrastructure in **Rust** and **Go**.
+Full-Stack Engineer at **Sofyrus Technologies** · Aligarh, Uttar Pradesh, India
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-himanshukashyap7906-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/himanshukashyap7906)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://himanshu7906.github.io/Himanshu_Portfolio/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:himanshu2001kashyap@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=himanshu7906&style=for-the-badge&color=0e75b6&label=Profile+views)
+
 </div>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-I am **Himanshu Kashyap**, a **Full-Stack Software Engineer and Generative AI Builder** based in **Aligarh, India**, with 1.5+ years of production experience shipping scalable software.
-
-- 🔭 **Currently Building:** Developer tools that let AI coding agents operate safely in real environments (browsers, servers, and codebases), alongside lightweight self-hosted infrastructure in **Rust** and **Go**.
-- 💼 **Day Job:** Full-Stack Engineer at **Sofyrus Technologies**, where I engineered **COCFO**—a unified financial reporting platform integrating QuickBooks, Xero, Zoho Books, and Wafeq with an embedded RAG-powered AI assistant.
-- 🎓 **Education & Research:** MCA Graduate (**Galgotias University**) · Published Machine Learning Researcher (*Depression Detection Using Machine Learning and Neural Networks*, JETIR).
+- 🔭 **Building:** MCP servers, browser automation for AI agents, and agentless server monitoring.
+- 💼 **Day job:** Full-Stack Engineer at **Sofyrus Technologies**. I built **COCFO**, a financial reporting platform that unifies QuickBooks, Xero, Zoho Books and Wafeq, with a RAG-powered AI assistant built in.
+- 🎓 **Education:** MCA, **Galgotias University**. Published ML research: *Depression Detection Using Machine Learning and Neural Networks* (JETIR).
+- 🤝 **Open to:** full-stack, AI agent tooling and systems engineering roles or collaborations.
 
 ---
 
-### 🚀 Flagship Open-Source & Systems Projects
+## 🚀 Featured Open-Source Projects
 
-| Project | Description | Tech Stack |
+| Project | What it does | Stack |
 | :--- | :--- | :--- |
-| **[🛡️ VulnRadar](https://github.com)** | **Reachability-aware dependency vulnerability scanner** for GitHub repos. Checks OSV.dev & GitHub advisories every 15 minutes, pinpoints exact imported lines to eliminate alert noise, and offers optional Ollama/AI review. | `Go` · `SQLite` · `GitHub App` · `Ollama` |
-| **[🖥️ Hostwarden](https://github.com)** | **Agentless Linux server monitoring over SSH** compiled into a single binary. Tracks CPU, memory, disk, Docker restarts/OOM kills, systemd failures, and SSH logins with AES-256-GCM encrypted credentials. | `Rust` · `Axum` · `SQLx` · `React` · `TypeScript` |
-| **[🌐 Tether](https://github.com)** | **MCP (Model Context Protocol) server & Chrome MV3 extension** enabling Claude Code, Cursor, Gemini CLI, and Codex to safely automate a real browser via Chrome DevTools Protocol with compact DOM snapshots. | `Node.js` · `MCP` · `WebSockets` · `CDP` |
-| **[🤖 Agent Squad](https://github.com)** | **10-agent AI software development team** installed as slash commands (product, architecture, backend, frontend, DevOps, security, QA, docs) with persistent file-based project memory across sessions. | `PowerShell` · `Claude Code` · `Prompt Engineering` |
-| **[📸 Scrollshot](https://github.com)** | **Cross-browser Manifest V3 screenshot extension** (Chrome, Edge, Firefox, Safari) that captures full pages, viewports, regions, or single DOM elements and copies straight to the clipboard. | `JavaScript` · `WebExtensions` · `OffscreenCanvas` |
+| **[🌐 Reins](https://github.com/himanshu7906/reins)** | Gives Claude Code, Codex, Cursor, Gemini CLI or any AI agent control of the Chrome you already use: your logins and tabs, real clicks over CDP, many agents in parallel. MCP server + CLI, one-line install. | `Node.js` · `MCP` · `CDP` · `Chrome MV3` |
+| **[🛡️ VulnRadar](https://github.com/himanshu7906/VulnRadar)** | Reachability-aware dependency vulnerability scanner. Polls OSV.dev and GitHub advisories and only alerts when a vulnerable function is actually imported, with file, line, reason and fix. | `Go` · `SQLite` · `GitHub App` · `Ollama` |
+| **[🖥️ Hostwarden](https://github.com/himanshu7906/hostwarden)** | Agentless Linux server monitoring over SSH in a single Rust binary: CPU, memory, disk, Docker restarts and OOM kills, systemd failures, SSH logins, alerts. Nothing installed on your servers. | `Rust` · `Axum` · `SQLite` · `React` |
+| **[🤖 Agent Squad](https://github.com/himanshu7906/Agent-Squad)** | 10 specialist AI dev agents (product, architecture, backend, frontend, DevOps, security, QA, docs) as slash commands for Claude Code, Codex and Antigravity, with persistent project memory. | `PowerShell` · `Claude Code` · `Prompt Engineering` |
+| **[📸 Scrollshot](https://github.com/himanshu7906/Scrollshot)** | Cross-browser Manifest V3 extension that captures a full page, viewport, region or element straight to your clipboard. | `JavaScript` · `WebExtensions` · `OffscreenCanvas` |
+
+## 🧩 More Full-Stack & AI Work
+
+- **[MediSync](https://github.com/himanshu7906/MediSync)**: doctor appointment platform with patient, doctor and admin roles, Razorpay payments and a GSAP UI *(MERN)*.
+- **[AI Mock Interview App](https://github.com/himanshu7906/Mock_Interview_App)**: live AI interviewer over WebSockets with LLM scoring and feedback *(TypeScript)*.
+- **[NestJS Auth Microservices](https://github.com/himanshu7906/Nest-Auth-Microservices)**: API gateway, auth and user services over TCP with JWT, RBAC, Prisma and PostgreSQL.
+- **[MediBot](https://github.com/himanshu7906/MediBot--AI--Powered)**: medical assistant chatbot using RAG over a vector database *(Python, LLM)*.
+- **[AI CV Scoring Agent](https://github.com/himanshu7906/-Automated-CV-Scoring-and-Feedback-AI-Agent)**: scores CVs for ATS fit and suggests improvements *(Python)*.
+- **[Twitter ETL Pipeline](https://github.com/himanshu7906/Twitter-ETL-Pipeline-Airflow)**: Apache Airflow DAG from the X API through Pandas into PostgreSQL.
 
 ---
 
-### 🧩 Selected Full-Stack, AI & Open-Source Work
-
-- **[Reins (Open-Source Contributor)](https://github.com)** — Engineered shared per-site memory, parameterized workflow recipes, prompt-injection security hardening, and CI unit tests for an MCP browser extension.
-- **[MediSync](https://github.com)** — Multi-role healthcare booking platform (patient, doctor, admin) with slot scheduling, Razorpay payments, and GSAP animations *(MongoDB, Express, React, Node.js)*.
-- **[AI Mock Interview Platform](https://github.com)** — Real-time technical and behavioral AI interviewer over WebSockets with automated LLM scoring *(FastAPI, React, TypeScript, PostgreSQL)*.
-- **[NestJS Auth Microservices](https://github.com)** — TCP microservice architecture featuring an API gateway, JWT refresh-token rotation, RBAC, and Docker deployment *(NestJS, Prisma, PostgreSQL)*.
-- **[Twitter ETL Pipeline](https://github.com)** — Automated Apache Airflow DAG extracting, transforming (Pandas), and loading social data into PostgreSQL *(Python, Airflow)*.
-
----
-
-### 🛠️ Technical Stack
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev" alt="Languages and Frontend" />
-  <br />
-  <img src="https://skillicons.dev" alt="Backend, Databases and DevOps" />
+  <img src="https://skillicons.dev/icons?i=ts,js,rust,go,py,cs,react,nextjs,tailwind,redux&perline=10" alt="TypeScript, JavaScript, Rust, Go, Python, C#, React, Next.js, Tailwind CSS, Redux" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,flask,dotnet,postgres,mongodb,redis,sqlite&perline=10" alt="Node.js, NestJS, Express, FastAPI, Flask, .NET, PostgreSQL, MongoDB, Redis, SQLite" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=prisma,mysql,docker,githubactions,aws,linux,git,vscode&perline=10" alt="Prisma, MySQL, Docker, GitHub Actions, AWS, Linux, Git, VS Code" />
 </p>
 
-- **Languages:** TypeScript, JavaScript (ES6+), Rust, Go, Python, C#, SQL
-- **Frontend & Extensions:** React.js, Next.js, Redux, Tailwind CSS, shadcn/ui, GSAP, Chrome Extensions (Manifest V3)
-- **Backend & APIs:** Node.js, NestJS, Express.js, .NET, FastAPI, Flask, REST APIs, WebSockets, Microservices (TCP)
-- **Generative AI & Agents:** Model Context Protocol (MCP), Multi-Agent Systems, RAG, Vector Databases (Pinecone), LangChain, Claude, OpenAI, Google Gemini, Ollama
-- **Databases, Cloud & Security:** PostgreSQL, SQLite, MySQL, MongoDB, Redis, Prisma, Docker, GitHub Actions (CI/CD), AWS, Linux, SSH
+- **Languages:** TypeScript, JavaScript, Rust, Go, Python, C#, SQL
+- **Frontend & extensions:** React, Next.js, Redux, Tailwind CSS, shadcn/ui, GSAP, Chrome Extensions (Manifest V3)
+- **Backend & APIs:** Node.js, NestJS, Express, .NET, FastAPI, Flask, REST, WebSockets, microservices
+- **Generative AI & agents:** Model Context Protocol (MCP), multi-agent systems, RAG, vector databases (Pinecone), LangChain, Claude, OpenAI, Gemini, Ollama
+- **Data, cloud & DevOps:** PostgreSQL, MySQL, MongoDB, Redis, SQLite, Prisma, Docker, GitHub Actions, AWS, Linux, SSH, Apache Airflow
 
 ---
 
-### 📊 GitHub Activity
+## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://vercel.app" alt="Himanshu Kashyap GitHub Stats" />
-  <img height="165" src="https://vercel.app" alt="Top Languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=himanshu7906&theme=github" alt="Himanshu Kashyap's GitHub stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=himanshu7906&theme=github" alt="Himanshu Kashyap's top languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=himanshu7906&hide_border=true" alt="Himanshu Kashyap's GitHub streak" />
 </div>
 
 ---
 
 <div align="center">
-  <sub>Open to full-stack engineering, AI agent tooling, and systems roles or collaborations. Connect with <b>Himanshu Kashyap</b> on <a href="https://linkedin.com">LinkedIn</a> or explore the <a href="https://github.io">Portfolio</a>.</sub>
+  <sub>Let's build something. Reach me on <a href="https://www.linkedin.com/in/himanshukashyap7906">LinkedIn</a> or see my <a href="https://himanshu7906.github.io/Himanshu_Portfolio/">portfolio</a>.</sub>
 </div>
