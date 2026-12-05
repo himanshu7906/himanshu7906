@@ -9,6 +9,7 @@ Full-Stack Engineer at **Sofyrus Technologies** · Aligarh, Uttar Pradesh, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-himanshukashyap7906-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/himanshukashyap7906)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://himanshu7906.github.io/Himanshu_Portfolio/)
+[![About.me](https://img.shields.io/badge/About.me-himanshu--kashyap-00A98F?style=for-the-badge&logo=aboutdotme&logoColor=white)](https://about.me/himanshu-kashyap)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:himanshu2001kashyap@gmail.com)
 ![Profile views](https://komarev.com/ghpvc/?username=himanshu7906&style=for-the-badge&color=0e75b6&label=Profile+views)
 
